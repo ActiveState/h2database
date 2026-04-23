@@ -122,6 +122,10 @@ public class FunctionAlias extends SchemaObjectBase {
     }
 
     private void loadFromSource() {
+        if (this.source != null) {
+            throw DbException.get(ErrorCode.FEATURE_NOT_SUPPORTED_1,
+                "Dynamic Java compilation disabled to prevent RCE (CVE-2018-10054)");
+        }
         SourceCompiler compiler = database.getCompiler();
         synchronized (compiler) {
             String fullClassName = Constants.USER_PACKAGE + "." + getName();
