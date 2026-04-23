@@ -11,6 +11,7 @@ import java.sql.DriverManager;
 import java.sql.DriverPropertyInfo;
 import java.sql.SQLException;
 import java.util.Properties;
+import java.util.logging.Logger;
 import org.h2.engine.Constants;
 import org.h2.jdbc.JdbcConnection;
 import org.h2.message.DbException;
@@ -145,6 +146,11 @@ public class Driver implements java.sql.Driver {
         } catch (SQLException e) {
             TraceSystem.traceThrowable(e);
         }
+    }
+
+    // JDBC 4.1 stub (Java 7+)
+    public Logger getParentLogger() throws java.sql.SQLFeatureNotSupportedException {
+        throw new java.sql.SQLFeatureNotSupportedException("getParentLogger");
     }
 
 }

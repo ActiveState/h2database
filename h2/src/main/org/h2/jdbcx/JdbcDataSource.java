@@ -394,4 +394,9 @@ implements XADataSource, DataSource, ConnectionPoolDataSource, Serializable, Ref
         return getTraceObjectName() + ": url=" + url + " user=" + userName;
     }
 
+    // JDBC 4.1 stub (Java 7+)
+    public java.util.logging.Logger getParentLogger() throws java.sql.SQLFeatureNotSupportedException {
+        throw new java.sql.SQLFeatureNotSupportedException("getParentLogger");
+    }
+
 }

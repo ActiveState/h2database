@@ -2120,4 +2120,8 @@ public class SimpleResultSet implements ResultSet, ResultSetMetaData {
     }
 //## Java 1.6 end ##
 
+    // JDBC 4.1 stubs (Java 7+)
+    public <T> T getObject(int columnIndex, Class<T> type) throws SQLException { throw getUnsupportedException(); }
+    public <T> T getObject(String columnLabel, Class<T> type) throws SQLException { throw getUnsupportedException(); }
+
 }

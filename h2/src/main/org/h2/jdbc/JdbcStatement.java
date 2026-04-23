@@ -1008,5 +1008,9 @@ public class JdbcStatement extends TraceObject implements Statement {
         return getTraceObjectName();
     }
 
+    // JDBC 4.1 stubs (Java 7+)
+    public void closeOnCompletion() throws SQLException { }
+    public boolean isCloseOnCompletion() throws SQLException { return false; }
+
 }
 

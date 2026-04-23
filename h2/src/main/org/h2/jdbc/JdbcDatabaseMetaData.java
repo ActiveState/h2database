@@ -2850,4 +2850,8 @@ public class JdbcDatabaseMetaData extends TraceObject implements DatabaseMetaDat
         return getTraceObjectName() + ": " + conn;
     }
 
+    // JDBC 4.1 stubs (Java 7+)
+    public boolean generatedKeyAlwaysReturned() throws SQLException { return false; }
+    public java.sql.ResultSet getPseudoColumns(String catalog, String schemaPattern, String tableNamePattern, String columnNamePattern) throws SQLException { throw new SQLException("getPseudoColumns not supported"); }
+
 }

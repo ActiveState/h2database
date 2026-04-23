@@ -318,4 +318,9 @@ public class JdbcConnectionPool implements DataSource, ConnectionEventListener {
     }
 //## Java 1.6 end ##
 
+    // JDBC 4.1 stub (Java 7+)
+    public java.util.logging.Logger getParentLogger() throws java.sql.SQLFeatureNotSupportedException {
+        throw new java.sql.SQLFeatureNotSupportedException("getParentLogger");
+    }
+
 }

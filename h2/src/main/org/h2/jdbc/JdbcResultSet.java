@@ -3459,4 +3459,8 @@ public class JdbcResultSet extends TraceObject implements ResultSet {
         }
     }
 
+    // JDBC 4.1 stubs (Java 7+)
+    public <T> T getObject(int columnIndex, Class<T> type) throws SQLException { throw new SQLException("getObject(int,Class) not supported"); }
+    public <T> T getObject(String columnLabel, Class<T> type) throws SQLException { throw new SQLException("getObject(String,Class) not supported"); }
+
 }

@@ -1577,4 +1577,8 @@ public class JdbcCallableStatement extends JdbcPreparedStatement implements Call
         }
     }
 
+    // JDBC 4.1 stubs (Java 7+)
+    public <T> T getObject(int parameterIndex, Class<T> type) throws SQLException { throw new SQLException("getObject(int,Class) not supported"); }
+    public <T> T getObject(String parameterName, Class<T> type) throws SQLException { throw new SQLException("getObject(String,Class) not supported"); }
+
 }

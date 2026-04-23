@@ -1694,4 +1694,11 @@ public class JdbcConnection extends TraceObject implements Connection {
         trace.setLevel(level);
     }
 
+    // JDBC 4.1 stubs (Java 7+)
+    public void setSchema(String schema) throws SQLException { }
+    public String getSchema() throws SQLException { return null; }
+    public void abort(java.util.concurrent.Executor executor) throws SQLException { }
+    public void setNetworkTimeout(java.util.concurrent.Executor executor, int milliseconds) throws SQLException { }
+    public int getNetworkTimeout() throws SQLException { return 0; }
+
 }
