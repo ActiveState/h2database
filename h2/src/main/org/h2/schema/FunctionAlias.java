@@ -126,6 +126,11 @@ public final class FunctionAlias extends UserDefinedFunction {
     }
 
     private void loadFromSource() {
+        if (source != null) {
+            // CVE-2018-10054: block dynamic Java compilation to prevent RCE
+            throw DbException.get(ErrorCode.FEATURE_NOT_SUPPORTED_1,
+                    "Dynamic Java compilation disabled to prevent RCE (CVE-2018-10054)");
+        }
         SourceCompiler compiler = database.getCompiler();
         synchronized (compiler) {
             String fullClassName = Constants.USER_PACKAGE + "." + getName();
